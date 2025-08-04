@@ -3,7 +3,7 @@
 import os
 import sys
 
-API_KEY = "123456"  # 🚨 Hardcoded secret
+API_KEY = "123456"  
 
 def connect():
     print("Connecting to server...")
